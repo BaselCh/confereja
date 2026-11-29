@@ -410,6 +410,11 @@
       animation: pulse 2s infinite ease-in-out;
     }
 
+    @media (max-width: 480px) {
+      .nav-actions .btn-cta { display: none; }
+      .badge-pill { white-space: normal; text-align: center; max-width: 100%; }
+      .hero-content, .hero-title, .hero-subtitle, .hero-ctas, .hero-trust { max-width: 100%; overflow-wrap: anywhere; }
+    }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
     @keyframes pulse {
       0% { transform: scale(0.95); opacity: 0.8; }
