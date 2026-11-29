@@ -204,9 +204,9 @@
 
       <div style="display:flex; align-items:center; gap:16px;">
         <div class="lang-switcher">
-          <button class="lang-btn active" onclick="setLang('pt')" id="btn-pt">PT</button>
-          <button class="lang-btn" onclick="setLang('en')" id="btn-en">EN</button>
-          <button class="lang-btn" onclick="setLang('es')" id="btn-es">ES</button>
+          <button type="button" class="lang-btn active" aria-pressed="true" onclick="setLang('pt')" id="btn-pt">PT</button>
+          <button type="button" class="lang-btn" aria-pressed="false" onclick="setLang('en')" id="btn-en">EN</button>
+          <button type="button" class="lang-btn" aria-pressed="false" onclick="setLang('es')" id="btn-es">ES</button>
         </div>
         <a href="index.html" style="font-size:0.9rem;" id="back-link">← Voltar ao Início</a>
       </div>
@@ -574,9 +574,9 @@
     function setLang(lang) {
       if (!['pt', 'en', 'es'].includes(lang)) lang = 'pt';
       document.documentElement.lang = lang;
-      document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.lang-btn').forEach(b => { b.classList.remove('active'); b.setAttribute('aria-pressed', 'false'); });
       const btn = document.getElementById('btn-' + lang);
-      if (btn) btn.classList.add('active');
+      if (btn) { btn.classList.add('active'); btn.setAttribute('aria-pressed', 'true'); }
 
       document.getElementById('content-pt').style.display = lang === 'pt' ? 'block' : 'none';
       document.getElementById('content-en').style.display = lang === 'en' ? 'block' : 'none';
