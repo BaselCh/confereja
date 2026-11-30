@@ -233,7 +233,7 @@
         </div>
 
         <div class="highlight-box">
-          <strong>Resumo de Transparência:</strong> O <strong>ConfereJá</strong> processa imagens de etiquetas e cálculos de compras <strong>localmente no seu dispositivo</strong>. O desenvolvedor não opera servidores externos e não coleta seus dados pessoais, nomes de produtos, preços ou fotos de compras. Contudo, o kit de desenvolvimento integrado (Google ML Kit) transmite informações diagnósticas e de desempenho para a Google LLC para fins operacionais, conforme detalhado nesta política.
+          <strong>Resumo de Transparência:</strong> O <strong>ConfereJá</strong> processa imagens de etiquetas e cálculos de compras <strong>localmente no seu dispositivo</strong>. O desenvolvedor não coleta suas compras, nomes de produtos, preços ou fotos; só se você ativar os relatórios de erro (opcionais) o app envia ao servidor do desenvolvedor dados técnicos de falhas (seção 5). Contudo, o kit de desenvolvimento integrado (Google ML Kit) transmite informações diagnósticas e de desempenho para a Google LLC para fins operacionais, conforme detalhado nesta política.
         </div>
 
         <div class="policy-section">
@@ -267,12 +267,12 @@
         </div>
 
         <div class="policy-section">
-          <h2>Relatórios de erro (opcional)</h2>
-          <p>Nas versões de teste os relatórios de erro vêm ligados; na versão da loja ficam desligados até você ativá-los em Ajustes. Quando ativos, leituras que falham ou demoram e travamentos do app são enviados ao servidor do desenvolvedor (confereja.raselna.si) com modelo do aparelho, versão do Android e do app e o texto lido da etiqueta; nas versões de teste também a imagem recortada da etiqueta. Compras, histórico e dados da nota nunca são enviados. Os relatórios servem só para corrigir o app e são apagados após a correção.</p>
+          <h2>5. Relatórios de erro (opcional)</h2>
+          <p>Nas versões de teste os relatórios de erro vêm ligados; na versão da loja ficam desligados até você ativá-los em Ajustes. Quando ativos, leituras que falham ou demoram e travamentos do app são enviados ao servidor do desenvolvedor (confereja.raselna.si) por HTTPS, com modelo do aparelho, versões do Android e do app, tipo e duração da falha. Na versão da loja não vão o texto nem a foto da etiqueta; só as versões de teste enviam também o texto lido e a imagem recortada da etiqueta. Compras, histórico e dados da nota nunca são enviados, e nada é compartilhado com terceiros. Os relatórios servem só para corrigir o app e são apagados em até 30 dias. Desligar a opção ou usar "Apagar todas as compras" apaga os relatórios ainda não enviados; para pedir a exclusão dos já enviados, escreva para baseljamal@gmail.com.</p>
         </div>
 
         <div class="policy-section">
-          <h2>5. Coleta de Telemetria e Diagnóstico pelo Google ML Kit</h2>
+          <h2>6. Coleta de Telemetria e Diagnóstico pelo Google ML Kit</h2>
           <p>O aplicativo também mantém localmente as últimas 500 medições de duração e resultado das leituras. O relatório exportado inclui modelo do aparelho e versão do Android, sem fotos, nomes ou preços. Excluir todas as compras apaga essas medições.</p>
           <p>O Tesseract e seus modelos incluídos leem algarismos arábicos (0–9) e caracteres latinos localmente. As preferências de idioma e aparência ficam salvas no aparelho. Arquivos de fotos sem vínculo são limpos após 24 horas na inicialização, e excluir todas as compras remove também fotos de leituras pendentes.</p>
           <p>Para a funcionalidade de reconhecimento óptico de caracteres em etiquetas, o ConfereJá integra a biblioteca <strong>Google ML Kit Text Recognition</strong> e, para ler o QR code da nota, a <strong>Google ML Kit Barcode Scanning</strong>, fornecidas pela Google LLC.</p>
@@ -289,7 +289,7 @@
         </div>
 
         <div class="policy-section">
-          <h2>6. Armazenamento Local, Histórico e Controle pelo Usuário</h2>
+          <h2>7. Armazenamento Local, Histórico e Controle pelo Usuário</h2>
           <p>Os registros das compras (supermercado, nomes lidos, preços, quantidades, data, hora e totais calculados) são gravados em um banco de dados local SQLite (gerenciado via Room) dentro do ambiente isolado (<em>Sandbox</em>) do aplicativo no seu dispositivo.</p>
           <p>O usuário dispõe das seguintes opções de controle sobre os dados:</p>
           <ul>
@@ -306,27 +306,28 @@
         </div>
 
         <div class="policy-section">
-          <h2>7. Direitos do Titular sob a LGPD (Lei nº 13.709/2018)</h2>
-          <p>Em observância aos Artigos 17 e 18 da LGPD, os titulares de dados têm direito a confirmação de tratamento, acesso, correção e eliminação de seus dados. Como o desenvolvedor não opera servidores externos e não armazena dados em nuvem, a gestão e o descarte dos dados operacionais cabem diretamente ao titular no próprio dispositivo, mediante a limpeza de dados ou desinstalação do software.</p>
+          <h2>8. Direitos do Titular sob a LGPD (Lei nº 13.709/2018)</h2>
+          <p>Em observância aos Artigos 17 e 18 da LGPD, os titulares de dados têm direito a confirmação de tratamento, acesso, correção e eliminação de seus dados. Compras e histórico ficam só no dispositivo: a gestão e o descarte cabem diretamente ao titular, pelo próprio app, pela limpeza de dados ou pela desinstalação. Para relatórios de erro já enviados (seção 5), os pedidos de acesso ou exclusão são atendidos pelo e-mail baseljamal@gmail.com.</p>
         </div>
 
         <div class="policy-section">
-          <h2>8. Isenção de Vínculo Governamental ou com Estabelecimentos</h2>
+          <h2>9. Isenção de Vínculo Governamental ou com Estabelecimentos</h2>
           <p>O ConfereJá é um software independente de auxílio ao consumidor. Não possui convênio, afiliação, representação ou delegação de órgãos de fiscalização estatal, entidades governamentais, Juizados Especiais ou unidades do PROCON, tampouco possui parceria comercial com estabelecimentos comerciais ou redes de supermercados.</p>
         </div>
 
         <div class="policy-section">
-          <h2>9. Declaração para o Google Play (Data Safety)</h2>
+          <h2>10. Declaração para o Google Play (Data Safety)</h2>
           <p>Para fins do formulário de Segurança dos Dados (Data Safety Section) da Google Play Store:</p>
           <ul>
             <li><strong>Câmera:</strong> Utilizada como recurso de funcionalidade efêmera local; imagens não são coletadas nem compartilhadas pelo desenvolvedor.</li>
-            <li><strong>Identificadores do Dispositivo / Diagnóstico:</strong> Coletados exclusivamente pelo SDK Google ML Kit em nível de biblioteca para diagnósticos e desempenho, conforme documentação oficial da Google.</li>
+            <li><strong>Identificadores do Dispositivo / Diagnóstico:</strong> Coletados pelo SDK Google ML Kit em nível de biblioteca para diagnósticos e desempenho, conforme documentação oficial da Google.</li>
+            <li><strong>Registros de falhas / Diagnóstico (opcional):</strong> Relatórios de erro do próprio app, só quando o usuário os ativa em Ajustes; criptografados em trânsito (HTTPS), não compartilhados com terceiros, apagados em até 30 dias (seção 5).</li>
             <li><strong>Dados Pessoais / Financeiros:</strong> Nenhum dado cadastral ou financeiro é coletado, transmitido ou compartilhado pelo aplicativo.</li>
           </ul>
         </div>
 
         <div class="policy-section">
-          <h2>10. Canal de Comunicação e Contato</h2>
+          <h2>11. Canal de Comunicação e Contato</h2>
           <p>Para esclarecimentos, dúvidas técnicas ou questões relacionadas a esta Política de Privacidade, entre em contato:</p>
           <ul>
             <li><strong>Desenvolvedor Responsável:</strong> BaselCh</li>
@@ -353,7 +354,7 @@
         </div>
 
         <div class="highlight-box">
-          <strong>Transparency Summary:</strong> <strong>ConfereJá</strong> processes shelf label images and cart calculations <strong>locally on your device</strong>. The developer operates no remote servers and does not collect your personal data, grocery names, prices, or photos. However, the embedded Google ML Kit library transmits technical diagnostic and performance telemetry to Google LLC for operational purposes as outlined below.
+          <strong>Transparency Summary:</strong> <strong>ConfereJá</strong> processes shelf label images and cart calculations <strong>locally on your device</strong>. The developer does not collect your purchases, product names, prices or photos; only if you turn on the optional error reports does the app send technical failure data to the developer's server (section 5). However, the embedded Google ML Kit library transmits technical diagnostic and performance telemetry to Google LLC for operational purposes as outlined below.
         </div>
 
         <div class="policy-section">
@@ -387,12 +388,12 @@
         </div>
 
         <div class="policy-section">
-          <h2>Error Reports (optional)</h2>
-          <p>Test builds have error reports on; the store build keeps them off until you turn them on in Settings. When on, scans that fail or are slow and app crashes are sent to the developer's server (confereja.raselna.si) with device model, Android and app version and the text read from the label; test builds also send the cropped label image. Purchases, history and receipt data are never sent. Reports are used only to fix the app and are deleted once fixed.</p>
+          <h2>5. Error Reports (optional)</h2>
+          <p>Test builds have error reports on; the store build keeps them off until you turn them on in Settings. When on, scans that fail or are slow and app crashes are sent to the developer's server (confereja.raselna.si) over HTTPS, with device model, Android and app version, failure type and duration. The store build sends neither the label text nor the label photo; only test builds also send the text read and the cropped label image. Purchases, history and receipt data are never sent, and nothing is shared with third parties. Reports are used only to fix the app and are deleted within 30 days. Turning the option off or using "Erase all purchases" deletes reports not yet sent; to ask for deletion of reports already sent, write to baseljamal@gmail.com.</p>
         </div>
 
         <div class="policy-section">
-          <h2>5. Google ML Kit Telemetry and Diagnostic Data Collection</h2>
+          <h2>6. Google ML Kit Telemetry and Diagnostic Data Collection</h2>
           <p>The app also keeps the last 500 scan durations and outcomes locally. An exported report includes phone model and Android version, without photos, names or prices. Deleting all purchases clears these measurements.</p>
           <p>Bundled Tesseract models also recognize Arabic numerals (0–9) and Latin characters locally. Language and appearance preferences are stored on the device. Unreferenced scan photos are cleaned after 24 hours on app startup; deleting all purchases also clears pending scan photos.</p>
           <p>For text recognition on price tags, ConfereJá embeds the <strong>Google ML Kit Text Recognition</strong> library and, to read the receipt QR code, <strong>Google ML Kit Barcode Scanning</strong>, both provided by Google LLC.</p>
@@ -409,7 +410,7 @@
         </div>
 
         <div class="policy-section">
-          <h2>6. Local Storage, History, and User Controls</h2>
+          <h2>7. Local Storage, History, and User Controls</h2>
           <p>Shopping trip logs (store name, scanned items, prices, quantities, date, time, and calculated totals) are stored locally in an SQLite database (managed via Room) inside the isolated app sandbox on your device.</p>
           <p>The user exercises the following controls:</p>
           <ul>
@@ -426,27 +427,28 @@
         </div>
 
         <div class="policy-section">
-          <h2>7. Data Subject Rights (LGPD)</h2>
-          <p>Under Brazilian LGPD (Articles 17 and 18), data subjects have rights regarding confirmation, access, correction, and deletion. Because the developer maintains no cloud infrastructure or remote accounts, users exercise direct custody and deletion directly on their own devices by clearing app storage or uninstalling the app.</p>
+          <h2>8. Data Subject Rights (LGPD)</h2>
+          <p>Under Brazilian LGPD (Articles 17 and 18), data subjects have rights regarding confirmation, access, correction, and deletion. Purchases and history stay on the device only: users manage and delete them in the app, by clearing app storage or by uninstalling. For error reports already sent (section 5), access or deletion requests are handled at baseljamal@gmail.com.</p>
         </div>
 
         <div class="policy-section">
-          <h2>8. Non-Governmental and Non-Commercial Disclaimer</h2>
+          <h2>9. Non-Governmental and Non-Commercial Disclaimer</h2>
           <p>ConfereJá is an independent utility tool. It is not affiliated with, endorsed by, or acting on behalf of any government agency, PROCON, consumer protection bureau, or commercial supermarket chain.</p>
         </div>
 
         <div class="policy-section">
-          <h2>9. Google Play Data Safety Alignment</h2>
+          <h2>10. Google Play Data Safety Alignment</h2>
           <p>For Google Play Console Data Safety questionnaire declarations:</p>
           <ul>
             <li><strong>Camera:</strong> Utilized for ephemeral local on-device functionality; photos are not collected or transmitted by the developer.</li>
-            <li><strong>Device or Other IDs / Diagnostics:</strong> Collected exclusively by the Google ML Kit SDK at library level for diagnostics and analytics, as documented by Google.</li>
+            <li><strong>Device or Other IDs / Diagnostics:</strong> Collected by the Google ML Kit SDK at library level for diagnostics and analytics, as documented by Google.</li>
+            <li><strong>Crash logs / Diagnostics (optional):</strong> The app's own error reports, only when the user turns them on in Settings; encrypted in transit (HTTPS), not shared with third parties, deleted within 30 days (section 5).</li>
             <li><strong>Personal / Financial Data:</strong> No user personal, financial, or contact information is collected or shared.</li>
           </ul>
         </div>
 
         <div class="policy-section">
-          <h2>10. Contact and Communication</h2>
+          <h2>11. Contact and Communication</h2>
           <p>For questions or technical inquiries regarding this Privacy Policy:</p>
           <ul>
             <li><strong>Developer:</strong> BaselCh</li>
@@ -473,7 +475,7 @@
         </div>
 
         <div class="highlight-box">
-          <strong>Resumen de Transparencia:</strong> <strong>ConfereJá</strong> procesa las imágenes de etiquetas y los cálculos de compras <strong>localmente en su dispositivo</strong>. El desarrollador no opera servidores externos ni recopila sus datos personales, nombres de productos, precios o fotos. No obstante, la biblioteca integrada Google ML Kit transmite datos técnicos de diagnóstico y rendimiento a Google LLC para fines operativos, tal como se detalla a continuación.
+          <strong>Resumen de Transparencia:</strong> <strong>ConfereJá</strong> procesa las imágenes de etiquetas y los cálculos de compras <strong>localmente en su dispositivo</strong>. El desarrollador no recopila sus compras, nombres de productos, precios ni fotos; solo si activa los informes de error (opcionales) la app envía al servidor del desarrollador datos técnicos de fallos (sección 5). No obstante, la biblioteca integrada Google ML Kit transmite datos técnicos de diagnóstico y rendimiento a Google LLC para fines operativos, tal como se detalla a continuación.
         </div>
 
         <div class="policy-section">
@@ -507,12 +509,12 @@
         </div>
 
         <div class="policy-section">
-          <h2>Informes de error (opcional)</h2>
-          <p>En las versiones de prueba los informes de error vienen activados; en la versión de la tienda quedan desactivados hasta que los actives en Ajustes. Cuando están activos, las lecturas que fallan o tardan y los cierres de la app se envían al servidor del desarrollador (confereja.raselna.si) con modelo del teléfono, versión de Android y de la app y el texto leído de la etiqueta; en las versiones de prueba también la imagen recortada de la etiqueta. Las compras, el historial y los datos de la nota nunca se envían. Los informes solo sirven para corregir la app y se borran tras la corrección.</p>
+          <h2>5. Informes de error (opcional)</h2>
+          <p>En las versiones de prueba los informes de error vienen activados; en la versión de la tienda quedan desactivados hasta que los actives en Ajustes. Cuando están activos, las lecturas que fallan o tardan y los cierres inesperados de la app se envían por HTTPS al servidor del desarrollador (confereja.raselna.si) con el modelo del teléfono, las versiones de Android y de la app, el tipo y la duración del fallo. La versión de la tienda no envía el texto ni la foto de la etiqueta; solo las versiones de prueba envían también el texto leído y la imagen recortada de la etiqueta. Las compras, el historial y los datos de la nota nunca se envían, y nada se comparte con terceros. Los informes sirven solo para corregir la app y se borran en un máximo de 30 días. Desactivar la opción o usar "Borrar todas las compras" borra los informes aún no enviados; para pedir el borrado de los ya enviados, escribe a baseljamal@gmail.com.</p>
         </div>
 
         <div class="policy-section">
-          <h2>5. Telemetría y Diagnóstico de Google ML Kit</h2>
+          <h2>6. Telemetría y Diagnóstico de Google ML Kit</h2>
           <p>La aplicación conserva localmente las últimas 500 mediciones de duración y resultado de las lecturas. El informe exportado incluye el modelo y la versión de Android, sin fotos, nombres ni precios. Eliminar todas las compras borra estas mediciones.</p>
           <p>Los modelos Tesseract incluidos reconocen dígitos arábigos (0–9) y caracteres latinos localmente. Las preferencias de idioma y apariencia se guardan en el dispositivo. Las fotos sin vínculo se eliminan después de 24 horas al iniciar la aplicación; eliminar todas las compras también elimina las fotos pendientes.</p>
           <p>Para la funcionalidad de reconocimiento de texto en etiquetas, ConfereJá integra la biblioteca <strong>Google ML Kit Text Recognition</strong> y, para leer el código QR de la nota, <strong>Google ML Kit Barcode Scanning</strong>, ambas provistas por Google LLC.</p>
@@ -529,7 +531,7 @@
         </div>
 
         <div class="policy-section">
-          <h2>6. Almacenamiento Local, Historial y Control del Usuario</h2>
+          <h2>7. Almacenamiento Local, Historial y Control del Usuario</h2>
           <p>Los registros de compras (nombre de tienda, productos leídos, precios, cantidades, fecha, hora y totales calculados) se almacenan localmente en una base de datos SQLite (Room) dentro del entorno protegido (<em>Sandbox</em>) de la app en su dispositivo.</p>
           <p>El usuario dispone de los siguientes controles:</p>
           <ul>
@@ -546,27 +548,28 @@
         </div>
 
         <div class="policy-section">
-          <h2>7. Derechos de los Titulares (LGPD)</h2>
-          <p>Bajo la LGPD (Artículos 17 y 18), los usuarios tienen derecho a confirmación, acceso, rectificación y eliminación de datos. Dado que el desarrollador no opera servidores en la nube ni cuentas remotas, el usuario ejerce el control y eliminación directamente en su propio teléfono mediante el borrado de datos o la desinstalación.</p>
+          <h2>8. Derechos de los Titulares (LGPD)</h2>
+          <p>Bajo la LGPD (Artículos 17 y 18), los usuarios tienen derecho a confirmación, acceso, rectificación y eliminación de datos. Las compras y el historial quedan solo en el teléfono: el usuario los gestiona y borra en la app, borrando los datos o desinstalando. Para informes de error ya enviados (sección 5), las solicitudes de acceso o borrado se atienden en baseljamal@gmail.com.</p>
         </div>
 
         <div class="policy-section">
-          <h2>8. Exención de Vínculo Gubernamental o Comercial</h2>
+          <h2>9. Exención de Vínculo Gubernamental o Comercial</h2>
           <p>ConfereJá es un software utilitario independiente. No posee vínculo, afiliación, representación ni patrocinio oficial de organismos estatales, entidades de defensa del consumidor (como PROCON), juzgados ni cadenas de supermercados.</p>
         </div>
 
         <div class="policy-section">
-          <h2>9. Declaración para Google Play (Seguridad de Datos)</h2>
+          <h2>10. Declaración para Google Play (Seguridad de Datos)</h2>
           <p>A efectos del formulario de Seguridad de los Datos (Data Safety) de Google Play Store:</p>
           <ul>
             <li><strong>Cámara:</strong> Utilizada para funcionalidad efímera local; las fotos no son recopiladas ni compartidas por el desarrollador.</li>
-            <li><strong>Identificadores de Dispositivo / Diagnóstico:</strong> Recopilados exclusivamente por el SDK de Google ML Kit para diagnóstico y rendimiento, según la documentación oficial de Google.</li>
+            <li><strong>Identificadores de Dispositivo / Diagnóstico:</strong> Recopilados por el SDK de Google ML Kit para diagnóstico y rendimiento, según la documentación oficial de Google.</li>
+            <li><strong>Registros de fallos / Diagnóstico (opcional):</strong> Informes de error de la propia app, solo cuando el usuario los activa en Ajustes; cifrados en tránsito (HTTPS), no compartidos con terceros, borrados en un máximo de 30 días (sección 5).</li>
             <li><strong>Datos Personales / Financieros:</strong> La aplicación no recopila ni comparte ningún dato personal ni financiero.</li>
           </ul>
         </div>
 
         <div class="policy-section">
-          <h2>10. Canal de Contacto y Comunicación</h2>
+          <h2>11. Canal de Contacto y Comunicación</h2>
           <p>Para consultas técnicas o aclaraciones sobre esta Política de Privacidad:</p>
           <ul>
             <li><strong>Desarrollador Responsável:</strong> BaselCh</li>

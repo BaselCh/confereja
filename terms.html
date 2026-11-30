@@ -39,6 +39,10 @@
     p, li { font-size: 0.96rem; color: #334155; margin-bottom: 12px; }
     ul { padding-left: 20px; margin-bottom: 16px; }
     .disclaimer-box { background: var(--teal-50); border-left: 4px solid var(--teal-700); padding: 16px 20px; margin: 20px 0; border-radius: 4px; }
+    .lang-switch { display: flex; gap: 8px; justify-content: flex-end; margin-bottom: 16px; }
+    .lang-btn { font: inherit; font-weight: 700; font-size: 0.85rem; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--border); background: #fff; color: var(--teal-800); cursor: pointer; }
+    .lang-btn.active { background: var(--teal-800); color: #fff; border-color: var(--teal-800); }
+    @media (max-width: 480px) { .card { padding: 28px 20px; } h1 { font-size: 1.7rem; } }
     footer { border-top: 1px solid var(--border); padding: 30px; text-align: center; font-size: 0.85rem; color: var(--muted); background: #fff; }
   </style>
 </head>
@@ -49,12 +53,18 @@
         <img src="assets/confereja-play-icon-512.png" alt="ConfereJá Logo">
         <span>ConfereJá</span>
       </a>
-      <a href="index.html">← Voltar ao Início</a>
+      <a href="index.html" id="back-link">← Voltar ao Início</a>
     </div>
   </header>
 
   <main class="main-content">
     <div class="card">
+      <div class="lang-switch" role="group" aria-label="Idioma / Language">
+        <button type="button" class="lang-btn active" aria-pressed="true" onclick="setLang('pt')" id="btn-pt">PT</button>
+        <button type="button" class="lang-btn" aria-pressed="false" onclick="setLang('en')" id="btn-en">EN</button>
+        <button type="button" class="lang-btn" aria-pressed="false" onclick="setLang('es')" id="btn-es">ES</button>
+      </div>
+      <div id="content-pt">
       <h1>Termos de Uso do ConfereJá</h1>
       <p style="color:var(--muted); font-size:0.88rem; margin-bottom:24px;">Última atualização: 25 de Setembro de 2026</p>
 
@@ -79,11 +89,85 @@
 
       <h2>6. Contato</h2>
       <p>Dúvidas sobre estes termos podem ser encaminhadas para: <a href="mailto:baseljamal@gmail.com">baseljamal@gmail.com</a>.</p>
+      </div>
+      <div id="content-en" lang="en" style="display:none;">
+      <h1>ConfereJá Terms of Use</h1>
+      <p style="color:var(--muted); font-size:0.88rem; margin-bottom:24px;">Last updated: September 25, 2026</p>
+
+      <div class="disclaimer-box">
+        <strong>Important notice:</strong> ConfereJá is a strictly personal, informational tool for checking prices. It does not replace official regulators (such as PROCON or the courts) and has no official legal standing.
+      </div>
+
+      <h2>1. Purpose</h2>
+      <p>ConfereJá helps shoppers in physical stores: it reads the prices shown on shelf labels and keeps a running total before payment at the checkout.</p>
+
+      <h2>2. License</h2>
+      <p>When you get the app from the Google Play Store, you receive a personal, non-transferable, non-exclusive license to install and use it on devices you own.</p>
+
+      <h2>3. User Responsibility</h2>
+      <p>You are responsible for checking that the information read by the optical reader (OCR) is correct before using it as a reference at the store's checkout.</p>
+
+      <h2>4. No Link with Stores</h2>
+      <p>ConfereJá has no partnership, agreement or commercial affiliation with any supermarket or hypermarket chain. Any brands or names shown belong to their respective owners.</p>
+
+      <h2>5. Governing Law</h2>
+      <p>These Terms are governed by the laws of the Federative Republic of Brazil, in particular Law No. 8,078/1990 (Consumer Defense Code) and the Brazilian Internet Civil Framework (Law No. 12,965/2014).</p>
+
+      <h2>6. Contact</h2>
+      <p>Questions about these terms can be sent to: <a href="mailto:baseljamal@gmail.com">baseljamal@gmail.com</a>.</p>
+      </div>
+      <div id="content-es" lang="es" style="display:none;">
+      <h1>Términos de Uso de ConfereJá</h1>
+      <p style="color:var(--muted); font-size:0.88rem; margin-bottom:24px;">Última actualización: 25 de septiembre de 2026</p>
+
+      <div class="disclaimer-box">
+        <strong>Aviso importante:</strong> ConfereJá es una herramienta estrictamente personal e informativa para comprobar precios. No sustituye a las autoridades oficiales (como PROCON o los tribunales) y no tiene valor legal oficial.
+      </div>
+
+      <h2>1. Objeto</h2>
+      <p>ConfereJá ayuda al consumidor en tiendas físicas: lee los precios de las etiquetas de los estantes y lleva el total acumulado antes de pagar en la caja.</p>
+
+      <h2>2. Licencia de uso</h2>
+      <p>Al obtener la aplicación en Google Play Store, recibe una licencia personal, intransferible y no exclusiva para instalarla y usarla en dispositivos de su propiedad.</p>
+
+      <h2>3. Responsabilidad del usuario</h2>
+      <p>El usuario es responsable de comprobar que la información leída por el lector óptico (OCR) es correcta antes de usarla como referencia en la caja del establecimiento.</p>
+
+      <h2>4. Sin vínculo con establecimientos</h2>
+      <p>ConfereJá no tiene ninguna asociación, convenio ni afiliación comercial con cadenas de supermercados o hipermercados. Las marcas o nombres que aparezcan pertenecen a sus respectivos titulares.</p>
+
+      <h2>5. Legislación aplicable</h2>
+      <p>Estos Términos se rigen por las leyes de la República Federativa de Brasil, en especial la Ley nº 8.078/1990 (Código de Defensa del Consumidor) y el Marco Civil de Internet (Ley nº 12.965/2014).</p>
+
+      <h2>6. Contacto</h2>
+      <p>Las dudas sobre estos términos pueden enviarse a: <a href="mailto:baseljamal@gmail.com">baseljamal@gmail.com</a>.</p>
+      </div>
     </div>
   </main>
 
   <footer>
     <p>© 2026 ConfereJá. Todos os direitos reservados.</p>
   </footer>
+  <script>
+    const T = {
+      pt: { title: 'Termos de Uso — ConfereJá', back: '← Voltar ao Início', html: 'pt-BR' },
+      en: { title: 'Terms of Use — ConfereJá', back: '← Back to Home', html: 'en' },
+      es: { title: 'Términos de Uso — ConfereJá', back: '← Volver al Inicio', html: 'es' }
+    };
+    function setLang(lang) {
+      if (!T[lang]) lang = 'pt';
+      ['pt', 'en', 'es'].forEach(l => {
+        document.getElementById('content-' + l).style.display = l === lang ? 'block' : 'none';
+        const b = document.getElementById('btn-' + l);
+        b.classList.toggle('active', l === lang); b.setAttribute('aria-pressed', l === lang ? 'true' : 'false');
+      });
+      document.title = T[lang].title;
+      document.documentElement.lang = T[lang].html;
+      const back = document.getElementById('back-link');
+      back.textContent = T[lang].back;
+      back.href = lang === 'pt' ? 'index.html' : 'index.html?lang=' + lang;
+    }
+    setLang(new URLSearchParams(location.search).get('lang') || 'pt');
+  </script>
 </body>
 </html>
